@@ -222,3 +222,9 @@ Copyright protects original code, documentation and other eligible creative expr
   <strong>Sovereign AI Studio</strong><br/>
   Build specialized AI. Keep control of your data.
 </p>
+
+## Project discovery
+
+Sovereign AI Studio is an open-source project for exploring sovereign and locally controlled artificial intelligence workflows. It is aimed at developers and organizations evaluating private AI environments, local language models, data governance, model lifecycle management and self-hosted AI tooling. Refer to the repository's implementation and documentation for the exact capabilities currently available.
+
+<!-- search-discovery-summary -->
