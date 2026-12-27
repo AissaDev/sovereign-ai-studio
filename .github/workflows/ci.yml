@@ -1,0 +1,40 @@
+name: Repository CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  java-21:
+    name: Java 21 build and tests
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Java 21
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+
+      - name: Validate Java build applicability
+        shell: bash
+        run: |
+          set -euo pipefail
+          java -version
+
+          if find . -path './.git' -prune -o -type f \\
+            \\( -name '*.java' -o -name 'pom.xml' -o -name 'build.gradle' \\
+            -o -name 'build.gradle.kts' -o -name 'gradlew' \\) -print -quit | grep -q .; then
+            echo "Java project files detected, but this documentation repository has no declared Java build workflow."
+            echo "Add the appropriate Maven or Gradle verification command when Java sources are introduced."
+            exit 1
+          fi
+
+          echo "::notice::Java 21 build/tests are not applicable: this repository currently contains documentation only and no Java sources or build descriptor."
