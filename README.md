@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="LICENSE"><img alt="License: AGPL v3" src="https://img.shields.io/badge/License-AGPL--3.0-blue.svg"></a>
+  <a href="LICENSE"><img alt="License: MITNC-1.0" src="https://img.shields.io/badge/License-MITNC--1.0-red.svg"></a>
   <img alt="Status" src="https://img.shields.io/badge/status-early%20development-orange">
   <img alt="Architecture" src="https://img.shields.io/badge/architecture-modular-informational">
   <img alt="Local first" src="https://img.shields.io/badge/local--first-designed-success">
@@ -198,15 +198,15 @@ Before contributing:
 - Include automated tests for new behavior.
 - Follow the repository's coding conventions and update relevant documentation.
 
-By submitting a contribution, you agree that it is provided under the repository's **GNU Affero General Public License v3.0 (AGPL-3.0)**. If a separate contributor agreement is introduced in the future, it will be published explicitly and will apply prospectively according to its terms.
+By submitting a contribution, you agree that it is provided under the repository's **MIT + NO CLAUDE License (MITNC-1.0)**. If a separate contributor agreement is introduced in the future, it will be published explicitly and will apply prospectively according to its terms.
 
 ## License and intellectual property
 
-The source code in this repository is licensed under the **GNU Affero General Public License, version 3.0 only**. See [LICENSE](LICENSE).
+The source code in this repository is licensed under the **MIT + NO CLAUDE License (MITNC-1.0)**. See [LICENSE](LICENSE). Third-party components remain subject to their own licenses.
 
-AGPL-3.0 is a strong copyleft open-source license. It permits commercial use, modification and distribution subject to its conditions. In particular, section 13 addresses source-code availability for users interacting remotely with a modified version over a network.
+MITNC-1.0 grants MIT-style permissions to users other than the excluded parties defined in the license. It is a source-available custom license, not an OSI-approved open-source license. Review the full license text before reuse.
 
-Open-source licensing does **not** grant rights to use project trademarks, logos or branding. The project name and original visual identity are separate from the software license. No trademark license is granted by this repository.
+The source-available license does **not** grant rights to use project trademarks, logos or branding. The project name and original visual identity are separate from the software license. No trademark license is granted by this repository.
 
 Copyright protects original code, documentation and other eligible creative expression; it does not grant exclusive ownership of the general idea of a local AI model factory. Patent, trademark, contributor ownership and any future commercial licensing strategy require separate assessment. This section is informational and is not legal advice.
 
