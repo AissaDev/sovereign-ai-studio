@@ -19,7 +19,7 @@
 
 ## Vision
 
-**Sovereign AI Studio** is an open-source project aiming to make the creation and improvement of specialized AI systems accessible through one guided, industrial-grade workspace.
+**Sovereign AI Studio** is an source-available project aiming to make the creation and improvement of specialized AI systems accessible through one guided, industrial-grade workspace.
 
 It is designed for individuals, developers, professionals and organizations that want to work with their own datasets, existing models and business knowledge while retaining control over their infrastructure and data flows.
 
@@ -204,7 +204,7 @@ By submitting a contribution, you agree that it is provided under the repository
 
 The source code in this repository is licensed under the **MIT + NO CLAUDE License (MITNC-1.0)**. See [LICENSE](LICENSE). Third-party components remain subject to their own licenses.
 
-MITNC-1.0 grants MIT-style permissions to users other than the excluded parties defined in the license. It is a source-available custom license, not an OSI-approved open-source license. Review the full license text before reuse.
+MITNC-1.0 grants MIT-style permissions to users other than the excluded parties defined in the license. It is a source-available custom license, not an OSI-approved source-available license. Review the full license text before reuse.
 
 The source-available license does **not** grant rights to use project trademarks, logos or branding. The project name and original visual identity are separate from the software license. No trademark license is granted by this repository.
 
