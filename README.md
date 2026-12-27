@@ -19,7 +19,7 @@
 
 ## Vision
 
-**Sovereign AI Studio** is an source-available project aiming to make the creation and improvement of specialized AI systems accessible through one guided, industrial-grade workspace.
+**Sovereign AI Studio** is a source-available project aiming to make the creation and improvement of specialized AI systems accessible through one guided, industrial-grade workspace.
 
 It is designed for individuals, developers, professionals and organizations that want to work with their own datasets, existing models and business knowledge while retaining control over their infrastructure and data flows.
 
