@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="LICENSE"><img alt="License: AGPL v3" src="https://img.shields.io/badge/License-AGPL--3.0-blue.svg"></a>
+  <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/License-MIT-green.svg"></a>
   <img alt="Status" src="https://img.shields.io/badge/status-early%20development-orange">
   <img alt="Architecture" src="https://img.shields.io/badge/architecture-modular-informational">
   <img alt="Local first" src="https://img.shields.io/badge/local--first-designed-success">
@@ -198,13 +198,13 @@ Before contributing:
 - Include automated tests for new behavior.
 - Follow the repository's coding conventions and update relevant documentation.
 
-By submitting a contribution, you agree that it is provided under the repository's **GNU Affero General Public License v3.0 (AGPL-3.0)**. If a separate contributor agreement is introduced in the future, it will be published explicitly and will apply prospectively according to its terms.
+By submitting a contribution, you agree that it is provided under the repository's **MIT License**. If a separate contributor agreement is introduced in the future, it will be published explicitly and will apply prospectively according to its terms.
 
 ## License and intellectual property
 
-The source code in this repository is licensed under the **GNU Affero General Public License, version 3.0 only**. See [LICENSE](LICENSE).
+The source code in this repository is licensed under the **MIT License**. See [LICENSE](LICENSE).
 
-AGPL-3.0 is a strong copyleft open-source license. It permits commercial use, modification and distribution subject to its conditions. In particular, section 13 addresses source-code availability for users interacting remotely with a modified version over a network.
+The MIT License permits use, modification, distribution, sublicensing and commercial use, subject to preserving the copyright and permission notice. The software is provided without warranty.
 
 Open-source licensing does **not** grant rights to use project trademarks, logos or branding. The project name and original visual identity are separate from the software license. No trademark license is granted by this repository.
 
