@@ -2,7 +2,7 @@ name: Repository CI
 
 on:
   push:
-    branches: [main]
+    branches: ["**"]
   pull_request:
     branches: [main]
 
@@ -29,11 +29,8 @@ jobs:
           set -euo pipefail
           java -version
 
-          if find . -path './.git' -prune -o -type f \\
-            \\( -name '*.java' -o -name 'pom.xml' -o -name 'build.gradle' \\
-            -o -name 'build.gradle.kts' -o -name 'gradlew' \\) -print -quit | grep -q .; then
-            echo "Java project files detected, but this documentation repository has no declared Java build workflow."
-            echo "Add the appropriate Maven or Gradle verification command when Java sources are introduced."
+          if find . -path './.git' -prune -o -type f -print | grep -Eq '(^|/)(pom\.xml|build\.gradle(\.kts)?|gradlew)$|\.java$'; then
+            echo "Java project files were found. Add the repository's actual Maven or Gradle test command before relying on this check."
             exit 1
           fi
 
