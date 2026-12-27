@@ -32,7 +32,7 @@ The platform aims to cover the lifecycle from raw data to a tested, versioned an
 5. Monitor experiments, compare results and validate quality.
 6. Package, export and deploy the resulting solution in a controlled environment.
 
-> **Important:** this repository is in its early development phase. The capabilities described in this README express the project vision and roadmap; they are not claims that all features are already implemented.
+> **Important:** this repository is in its early development phase and currently contains documentation only; it does not yet include executable application source code. The capabilities described in this README express the project vision and roadmap, not claims that all features are already implemented.
 
 ## Product overview
 
@@ -204,7 +204,7 @@ By submitting a contribution, you agree that it is provided under the repository
 
 The source code in this repository is licensed under the **MIT + NO CLAUDE License (MITNC-1.0)**. See [LICENSE](LICENSE). Third-party components remain subject to their own licenses.
 
-MITNC-1.0 grants MIT-style permissions to users other than the excluded parties defined in the license. It is a source-available custom license, not an OSI-approved source-available license. Review the full license text before reuse.
+MITNC-1.0 grants MIT-style permissions to users other than the excluded parties defined in the license. It is a source-available custom license, not an OSI-approved open-source license. Review the full license text before reuse.
 
 The source-available license does **not** grant rights to use project trademarks, logos or branding. The project name and original visual identity are separate from the software license. No trademark license is granted by this repository.
 
