@@ -222,3 +222,9 @@ Copyright protects original code, documentation and other eligible creative expr
   <strong>Sovereign AI Studio</strong><br/>
   Build specialized AI. Keep control of your data.
 </p>
+
+## Project discovery
+
+Sovereign AI Studio is a documentation-stage project exploring a local-first AI development platform for dataset preparation, retrieval-augmented generation (RAG), model fine-tuning, evaluation and controlled deployment. Its intended audience includes developers, AI engineers and organizations interested in sovereign AI, private datasets, on-premises infrastructure and lifecycle management for specialized language models. This repository currently contains product and architecture documentation only; it does not yet provide an executable application. The roadmap describes planned capabilities, not implemented features.
+
+<!-- search-discovery-summary -->
